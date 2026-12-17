@@ -1,0 +1,28 @@
+﻿<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" rx="36" fill="#0B1220"/>
+  <rect x="24" y="24" width="1392" height="852" rx="28" fill="#111827" stroke="#334155"/>
+  <rect x="1000" y="70" width="160" height="52" rx="26" fill="#111827" stroke="#475569"/>
+  <text x="1050" y="104" fill="white" font-size="26" font-family="Arial">Export</text>
+  <rect x="1060" y="140" width="300" height="610" rx="28" fill="#0F172A" stroke="#334155"/>
+  <text x="1098" y="195" fill="white" font-size="34" font-family="Arial">Export</text>
+  <circle cx="1115" cy="255" r="12" fill="#67E8F9"/>
+  <text x="1145" y="264" fill="white" font-size="28" font-family="Arial">AI Studio</text>
+  <rect x="1095" y="640" width="230" height="64" rx="32" fill="url(#grad2)"/>
+  <text x="1130" y="680" fill="#020617" font-size="28" font-family="Arial" font-weight="700">Build with AI Studio</text>
+  <rect x="120" y="120" width="860" height="660" rx="28" fill="url(#gradbg)" stroke="#334155"/>
+  <rect x="360" y="190" width="380" height="520" rx="28" fill="#1E293B" stroke="#334155"/>
+  <circle cx="550" cy="280" r="58" fill="#0F172A" stroke="#67E8F9" stroke-width="4"/>
+  <text x="445" y="395" fill="white" font-size="58" font-family="Arial" font-weight="700">My Profile</text>
+  <rect x="430" y="590" width="240" height="56" rx="28" fill="url(#grad2)"/>
+  <text x="490" y="625" fill="#020617" font-size="24" font-family="Arial" font-weight="700">Contact Me</text>
+  <defs>
+    <linearGradient id="grad2" x1="430" y1="618" x2="670" y2="618" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="gradbg" x1="120" y1="120" x2="980" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+</svg>

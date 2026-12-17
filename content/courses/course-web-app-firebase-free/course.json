@@ -1,0 +1,41 @@
+{
+  "id": "course-web-app-firebase-free",
+  "slug": "course-web-app-firebase-free",
+  "title": "Khóa 4: Xây Web App Có Đăng Nhập & Database 0đ Với Firebase + Antigravity",
+  "description": "Bước lên cấp độ làm ứng dụng web thật: tạo tài khoản đăng nhập, lưu dữ liệu người dùng trên Firestore 0đ (không bị ngủ/pause), bảo mật rules chuẩn và deploy production lên Vercel.",
+  "level": "Trung cấp (Web App thực chiến)",
+  "order": 4,
+  "status": "published",
+  "lessons": [
+    {
+      "id": "firebase-app-01-setup",
+      "title": "Bài 1: Khởi tạo Firebase Spark 0đ (Auth + Firestore) & lấy bộ cấu hình chuẩn",
+      "description": "Tạo dự án Firebase miễn phí không cần thẻ tín dụng, bật đăng nhập Email/Password và tạo cơ sở dữ liệu Firestore.",
+      "moduleTitle": "Chặng 1: Hạ tầng Backend 0đ",
+      "order": 1,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/01-firebase-setup.md"
+    },
+    {
+      "id": "firebase-app-02-auth-crud",
+      "title": "Bài 2: Nhờ Antigravity xây trang Đăng nhập, Lưu dữ liệu & Bảo vệ trang riêng tư",
+      "description": "Tạo hệ thống xác thực bằng cookie ký HMAC an toàn và CRUD dữ liệu qua Server Actions.",
+      "moduleTitle": "Chặng 2: Tính năng ứng dụng",
+      "order": 2,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/02-auth-crud.md"
+    },
+    {
+      "id": "firebase-app-03-security-deploy",
+      "title": "Bài 3: Khóa Firestore Rules, nạp biến môi trường Vercel & Deploy Production",
+      "description": "Checklist bảo mật bắt buộc trước khi mở cho người dùng thật: khóa quyền ghi client, tạo SESSION_SECRET và deploy.",
+      "moduleTitle": "Chặng 3: Bảo mật & Vận hành",
+      "order": 3,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/03-security-deploy.md"
+    }
+  ]
+}

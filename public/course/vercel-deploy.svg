@@ -1,0 +1,21 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="32" fill="#07101F"/>
+  <rect x="36" y="36" width="1128" height="648" rx="28" fill="#0B1628" stroke="#243447"/>
+  <text x="72" y="102" fill="#F8FBFF" font-size="40" font-weight="700" font-family="Arial">Màn hình deploy trên Vercel</text>
+  <rect x="72" y="146" width="1056" height="468" rx="24" fill="#101A2C" stroke="#243447"/>
+  <rect x="110" y="186" width="320" height="52" rx="18" fill="#182232" stroke="#334155"/>
+  <text x="146" y="219" fill="#F8FBFF" font-size="24" font-family="Arial">1. Chọn repository GitHub</text>
+  <rect x="110" y="270" width="910" height="70" rx="20" fill="#0B1222" stroke="#243447"/>
+  <text x="146" y="313" fill="#E5EEF9" font-size="22" font-family="Arial">developer-portfolio</text>
+  <rect x="110" y="376" width="320" height="52" rx="18" fill="#182232" stroke="#334155"/>
+  <text x="146" y="409" fill="#F8FBFF" font-size="24" font-family="Arial">2. Framework: Next.js</text>
+  <rect x="110" y="462" width="240" height="60" rx="30" fill="url(#c)"/>
+  <text x="168" y="500" fill="#07101F" font-size="26" font-weight="700" font-family="Arial">3. Deploy</text>
+  <text x="72" y="658" fill="#7DD3FC" font-size="24" font-family="Arial">Bạn chỉ cần tìm đúng repo, để mặc định Next.js và bấm Deploy.</text>
+  <defs>
+    <linearGradient id="c" x1="110" y1="492" x2="350" y2="492" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#86EFAC"/>
+    </linearGradient>
+  </defs>
+</svg>

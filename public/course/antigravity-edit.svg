@@ -1,0 +1,25 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="32" fill="#07101F"/>
+  <rect x="36" y="36" width="1128" height="648" rx="28" fill="#0B1628" stroke="#243447"/>
+  <rect x="72" y="72" width="290" height="560" rx="24" fill="#0E1A2B" stroke="#243447"/>
+  <text x="102" y="118" fill="#7DD3FC" font-size="26" font-family="Arial">Prompt cho Antigravity</text>
+  <text x="102" y="170" fill="#E5EEF9" font-size="20" font-family="Arial">- sửa phần Hero</text>
+  <text x="102" y="208" fill="#E5EEF9" font-size="20" font-family="Arial">- headline rõ ràng</text>
+  <text x="102" y="246" fill="#E5EEF9" font-size="20" font-family="Arial">- 2 nút bấm</text>
+  <text x="102" y="284" fill="#E5EEF9" font-size="20" font-family="Arial">- khoảng trắng thoáng</text>
+  <rect x="402" y="72" width="726" height="560" rx="24" fill="#09111F" stroke="#243447"/>
+  <rect x="438" y="114" width="250" height="26" rx="13" fill="#13253A"/>
+  <rect x="438" y="170" width="440" height="22" rx="11" fill="#20334B"/>
+  <rect x="438" y="206" width="386" height="22" rx="11" fill="#20334B"/>
+  <rect x="438" y="242" width="420" height="22" rx="11" fill="#20334B"/>
+  <rect x="438" y="320" width="160" height="48" rx="24" fill="url(#b)"/>
+  <rect x="616" y="320" width="160" height="48" rx="24" fill="#182232" stroke="#334155"/>
+  <rect x="438" y="410" width="630" height="160" rx="24" fill="#0D1527" stroke="#243447"/>
+  <text x="72" y="668" fill="#86EFAC" font-size="24" font-family="Arial">Sau bước này bạn sẽ thấy phần Hero trên website thay đổi rõ rệt.</text>
+  <defs>
+    <linearGradient id="b" x1="438" y1="344" x2="598" y2="344" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#86EFAC"/>
+    </linearGradient>
+  </defs>
+</svg>

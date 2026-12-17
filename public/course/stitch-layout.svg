@@ -1,0 +1,27 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="32" fill="#07101F"/>
+  <rect x="36" y="36" width="1128" height="648" rx="28" fill="#0B1628" stroke="#243447"/>
+  <rect x="72" y="72" width="210" height="40" rx="20" fill="#103147" stroke="#38BDF8" opacity="0.9"/>
+  <text x="96" y="99" fill="#E6F7FF" font-size="20" font-family="Arial">Prompt trong Stitch</text>
+  <rect x="72" y="150" width="560" height="160" rx="28" fill="#0A1222" stroke="#243447"/>
+  <text x="104" y="212" fill="#F8FBFF" font-size="54" font-weight="700" font-family="Arial">Hero của portfolio</text>
+  <text x="104" y="254" fill="#A9B9CD" font-size="24" font-family="Arial">Bản xem trước sau khi Stitch tạo layout từ prompt</text>
+  <rect x="104" y="278" width="170" height="52" rx="26" fill="url(#a)"/>
+  <text x="138" y="311" fill="#07101F" font-size="20" font-weight="700" font-family="Arial">CTA chính</text>
+  <rect x="294" y="278" width="170" height="52" rx="26" fill="#182232" stroke="#334155"/>
+  <text x="327" y="311" fill="#E5EEF9" font-size="20" font-weight="700" font-family="Arial">CTA phụ</text>
+  <rect x="688" y="150" width="420" height="430" rx="28" fill="#121D30" stroke="#314155"/>
+  <rect x="724" y="190" width="348" height="110" rx="24" fill="#0D1527" stroke="#243447"/>
+  <rect x="724" y="326" width="348" height="110" rx="24" fill="#0D1527" stroke="#243447"/>
+  <rect x="724" y="462" width="348" height="110" rx="24" fill="#0D1527" stroke="#243447"/>
+  <text x="758" y="246" fill="#F8FBFF" font-size="28" font-weight="700" font-family="Arial">Feature box 1</text>
+  <text x="758" y="382" fill="#F8FBFF" font-size="28" font-weight="700" font-family="Arial">Feature box 2</text>
+  <text x="758" y="518" fill="#F8FBFF" font-size="28" font-weight="700" font-family="Arial">Feature box 3</text>
+  <text x="72" y="640" fill="#7DD3FC" font-size="24" font-family="Arial">Mẹo: chỉ cần nhìn bố cục, không cần hiểu code ở bước này.</text>
+  <defs>
+    <linearGradient id="a" x1="104" y1="304" x2="274" y2="304" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#86EFAC"/>
+    </linearGradient>
+  </defs>
+</svg>

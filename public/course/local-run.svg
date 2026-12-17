@@ -1,0 +1,15 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="32" fill="#07101F"/>
+  <rect x="48" y="48" width="1104" height="624" rx="28" fill="#0B1628" stroke="#243447"/>
+  <rect x="88" y="96" width="460" height="500" rx="24" fill="#0A1222" stroke="#243447"/>
+  <text x="120" y="146" fill="#7DD3FC" font-size="26" font-family="Arial">Terminal</text>
+  <text x="120" y="220" fill="#86EFAC" font-size="24" font-family="monospace">npm run dev</text>
+  <text x="120" y="272" fill="#E5EEF9" font-size="22" font-family="monospace">ready - started server on 3000</text>
+  <text x="120" y="324" fill="#E5EEF9" font-size="22" font-family="monospace">Local: http://localhost:3000</text>
+  <rect x="616" y="96" width="464" height="500" rx="24" fill="#101A2C" stroke="#243447"/>
+  <rect x="646" y="126" width="404" height="42" rx="21" fill="#182232" stroke="#334155"/>
+  <text x="680" y="154" fill="#F8FBFF" font-size="22" font-family="Arial">http://localhost:3000</text>
+  <rect x="670" y="210" width="360" height="170" rx="22" fill="#0B1222" stroke="#243447"/>
+  <text x="708" y="290" fill="#F8FBFF" font-size="44" font-weight="700" font-family="Arial">Website mẫu đang chạy</text>
+  <text x="88" y="640" fill="#7DD3FC" font-size="24" font-family="Arial">Nếu bạn thấy màn hình như thế này nghĩa là bước chạy local đã thành công.</text>
+</svg>

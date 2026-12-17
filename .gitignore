@@ -1,0 +1,12 @@
+.next
+node_modules
+.env.local
+dist
+coverage
+*.log
+
+# Firebase Admin service account — chứa private key, không commit
+firebase-key.json
+*-firebase-adminsdk-*.json
+firebase-adminsdk*.json
+tmp_vi.txt

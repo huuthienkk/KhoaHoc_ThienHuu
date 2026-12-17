@@ -1,0 +1,14 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="32" fill="#07101F"/>
+  <rect x="40" y="40" width="1120" height="640" rx="28" fill="#0B1628" stroke="#243447"/>
+  <text x="84" y="110" fill="#F8FBFF" font-size="42" font-weight="700" font-family="Arial">Cách lưu bản dự phòng thật đơn giản</text>
+  <rect x="84" y="160" width="1032" height="120" rx="24" fill="#0F1B2D" stroke="#243447"/>
+  <text x="118" y="212" fill="#7DD3FC" font-size="26" font-family="Arial">1. Sao chép thư mục dự án</text>
+  <text x="118" y="248" fill="#E5EEF9" font-size="22" font-family="Arial">Đổi tên thành developer-portfolio-backup trước khi sửa lớn.</text>
+  <rect x="84" y="310" width="1032" height="120" rx="24" fill="#0F1B2D" stroke="#243447"/>
+  <text x="118" y="362" fill="#7DD3FC" font-size="26" font-family="Arial">2. Đặt tên file dễ hiểu</text>
+  <text x="118" y="398" fill="#E5EEF9" font-size="22" font-family="Arial">Ví dụ: hero-final, hero-v2, screenshot-home để bạn không bị nhầm.</text>
+  <rect x="84" y="460" width="1032" height="120" rx="24" fill="#0F1B2D" stroke="#243447"/>
+  <text x="118" y="512" fill="#7DD3FC" font-size="26" font-family="Arial">3. Nếu sửa hỏng</text>
+  <text x="118" y="548" fill="#E5EEF9" font-size="22" font-family="Arial">Quay lại bản backup thay vì cố sửa trong hoảng loạn.</text>
+</svg>

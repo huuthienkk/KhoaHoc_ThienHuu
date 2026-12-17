@@ -1,0 +1,37 @@
+{
+  "name": "web-khoahoc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "migrate:v2": "node --env-file=.env.local scripts/migrate-v2.mjs",
+    "migrate:v2:dry": "node --env-file=.env.local scripts/migrate-v2.mjs --dry-run",
+    "seed:courses": "node --env-file=.env.local scripts/seed-all-courses.mjs",
+    "seed:courses:dry": "node scripts/seed-all-courses.mjs --dry-run",
+    "seed:course": "node scripts/ensure-course-assets.mjs && node --env-file=.env.local scripts/seed-portfolio-course.mjs",
+    "seed:course:assets": "node scripts/ensure-course-assets.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "firebase": "^11.6.1",
+    "firebase-admin": "^13.1.0",
+    "lucide-react": "^0.511.0",
+    "next": "15.2.9",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.4",
+    "@types/node": "^22.14.1",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "eslint": "^9.23.0",
+    "eslint-config-next": "15.2.9",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "course-landing-page-sales",
+  "slug": "course-landing-page-sales",
+  "title": "Khóa 3: Tự Tạo Landing Page Bán Hàng & Nhận Đơn Tự Động Bằng AI",
+  "description": "Tự thiết kế trang bán hàng chuyển đổi cao bằng Stitch + Antigravity, gắn nút chốt đơn Zalo/Messenger và lưu toàn bộ đơn hàng tự động về Google Sheets + báo Telegram 0đ.",
+  "level": "Người mới kinh doanh / Freelancer",
+  "order": 3,
+  "status": "published",
+  "lessons": [
+    {
+      "id": "landing-sales-01-structure",
+      "title": "Bài 1: Thiết kế Landing Page bán hàng chuyển đổi cao bằng Stitch & AI Studio",
+      "description": "Áp dụng công thức 7 phần của một trang bán hàng ra đơn và xuất trọn bộ giao diện bằng AI.",
+      "moduleTitle": "Chặng 1: Giao diện bán hàng",
+      "order": 1,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/01-structure.md"
+    },
+    {
+      "id": "landing-sales-02-cta-speed",
+      "title": "Bài 2: Tối ưu bảng giá, nút Zalo/Messenger nổi & tốc độ tải ảnh trên Mobile",
+      "description": "Tinh chỉnh giao diện mobile-first trên Antigravity để khách chạy quảng cáo bấm mua mượt mà.",
+      "moduleTitle": "Chặng 2: Tối ưu chuyển đổi",
+      "order": 2,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/02-cta-speed.md"
+    },
+    {
+      "id": "landing-sales-03-sheets-telegram",
+      "title": "Bài 3: Form đặt hàng tự lưu Google Sheets & báo đơn mới về Telegram (0đ)",
+      "description": "Kết nối Google Apps Script 0đ để mỗi khi khách đặt hàng là lưu ngay vào bảng tính và rung chuông báo Telegram.",
+      "moduleTitle": "Chặng 3: Tự động hóa nhận đơn",
+      "order": 3,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/03-sheets-telegram.md"
+    }
+  ]
+}

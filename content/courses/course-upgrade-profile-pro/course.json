@@ -1,0 +1,41 @@
+{
+  "id": "course-upgrade-profile-pro",
+  "slug": "course-upgrade-profile-pro",
+  "title": "Khóa 2: Nâng cấp Web Profile Chuyên Nghiệp (Domain, Form Liên Hệ & SEO)",
+  "description": "Nối tiếp Khóa 1: gắn tên miền riêng cho website trên Vercel, thêm form liên hệ nhận tin nhắn khách hàng tự động và tối ưu hiển thị đẹp khi chia sẻ lên Facebook, Zalo.",
+  "level": "Cơ bản (sau Khóa 1)",
+  "order": 2,
+  "status": "published",
+  "lessons": [
+    {
+      "id": "profile-pro-01-custom-domain",
+      "title": "Bài 1: Gắn tên miền riêng (Custom Domain) & HTTPS miễn phí trên Vercel",
+      "description": "Biến link .vercel.app thành tên miền cá nhân chuyên nghiệp như tenban.com chỉ trong vài phút.",
+      "moduleTitle": "Chặng 1: Chuyên nghiệp hóa địa chỉ web",
+      "order": 1,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/01-custom-domain.md"
+    },
+    {
+      "id": "profile-pro-02-contact-form",
+      "title": "Bài 2: Thêm Form Liên Hệ nhận tin nhắn khách hàng tự động (0đ)",
+      "description": "Dùng Antigravity tạo form liên hệ hoạt động thật, khách gửi là báo ngay về Email của bạn.",
+      "moduleTitle": "Chặng 2: Biến web thành kênh nhận khách",
+      "order": 2,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/02-contact-form.md"
+    },
+    {
+      "id": "profile-pro-03-seo-analytics",
+      "title": "Bài 3: Tối ưu SEO, ảnh chia sẻ Zalo/Facebook & đo lượt truy cập 0đ",
+      "description": "Cài đặt tiêu đề, ảnh thumbnail Open Graph đẹp mắt khi gửi link và theo dõi lượng người xem mỗi ngày.",
+      "moduleTitle": "Chặng 3: Đo lường & chia sẻ chuyên nghiệp",
+      "order": 3,
+      "isPreview": false,
+      "contentRevision": "2026-v2",
+      "contentFile": "lessons/03-seo-analytics.md"
+    }
+  ]
+}

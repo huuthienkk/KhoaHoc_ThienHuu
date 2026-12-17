@@ -1,0 +1,486 @@
+﻿@import "tailwindcss";
+
+:root {
+  --background: #141210;
+  --background-soft: rgba(20, 18, 16, 0.8);
+  --foreground: #f5efe6;
+  --muted: #b5a89a;
+  --line: rgba(245, 239, 230, 0.1);
+  --line-warm: rgba(217, 119, 87, 0.28);
+  --card: rgba(31, 27, 24, 0.88);
+  --card-strong: rgba(24, 21, 18, 0.96);
+  --accent: #d97757;
+  --accent-hover: #e58868;
+  --accent-soft: rgba(217, 119, 87, 0.14);
+  --accent-warm: #e8a87c;
+  --accent-strong: #6bbf8a;
+  --shadow: 0 24px 64px rgba(8, 6, 4, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(217, 119, 87, 0.16), transparent 32%),
+    radial-gradient(circle at 88% 8%, rgba(232, 168, 124, 0.11), transparent 30%),
+    radial-gradient(circle at 50% 85%, rgba(180, 92, 62, 0.1), transparent 36%),
+    linear-gradient(180deg, #161311 0%, #1c1815 48%, #13110f 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+pre,
+code,
+textarea {
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans), sans-serif;
+}
+
+.font-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.glass-card {
+  background: linear-gradient(180deg, rgba(35, 30, 26, 0.92), rgba(26, 22, 19, 0.84));
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.bento-card {
+  background: linear-gradient(165deg, rgba(38, 33, 28, 0.94), rgba(25, 22, 19, 0.9));
+  border: 1px solid rgba(245, 239, 230, 0.09);
+  box-shadow: 0 20px 50px rgba(8, 6, 4, 0.45);
+  transition: border-color 180ms ease, transform 180ms ease, background-color 180ms ease;
+}
+
+.bento-card:hover {
+  border-color: rgba(217, 119, 87, 0.34);
+}
+
+.btn-terracotta {
+  background: linear-gradient(135deg, #d97757 0%, #c96442 100%);
+  color: #fff9f2;
+  box-shadow: 0 12px 28px rgba(217, 119, 87, 0.28);
+  transition: transform 150ms ease, filter 150ms ease;
+}
+
+.btn-terracotta:hover {
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+}
+
+.page-shell {
+  position: relative;
+  overflow-x: clip;
+}
+
+.page-shell::before,
+.page-shell::after {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.page-shell::before {
+  top: -7rem;
+  left: -6rem;
+  width: 20rem;
+  height: 20rem;
+  background: rgba(217, 119, 87, 0.14);
+}
+
+.page-shell::after {
+  right: -8rem;
+  bottom: 4rem;
+  width: 24rem;
+  height: 24rem;
+  background: rgba(232, 168, 124, 0.09);
+}
+
+.grid-sheen {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(245, 239, 230, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 239, 230, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(180deg, rgba(255, 255, 255, 0.4), transparent 78%);
+  pointer-events: none;
+}
+
+.prose-lesson p {
+  margin: 0;
+  line-height: 1.9;
+  color: #e6dccf;
+}
+
+.prose-lesson h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fffaf3;
+}
+
+.prose-lesson ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.65rem;
+  color: #e6dccf;
+}
+
+.prose-lesson li {
+  line-height: 1.8;
+}
+
+@keyframes float-orb {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -22px, 0) scale(1.06);
+  }
+}
+
+@keyframes float-orb-reverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-22px, 16px, 0) scale(0.95);
+  }
+}
+
+@keyframes shimmer-warm {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes deck-in-next {
+  0% {
+    opacity: 0;
+    transform: translate3d(42px, 12px, 0) scale(0.96) rotate(1.2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes deck-in-prev {
+  0% {
+    opacity: 0;
+    transform: translate3d(-42px, 12px, 0) scale(0.96) rotate(-1.2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+}
+
+.animate-deck-next {
+  animation: deck-in-next 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-deck-prev {
+  animation: deck-in-prev 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.deck-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(217, 119, 87, 0.38) transparent;
+}
+
+.deck-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.deck-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 119, 87, 0.35);
+  border-radius: 9999px;
+}
+
+.animate-orb {
+  animation: float-orb 11s ease-in-out infinite;
+}
+
+.animate-orb-slow {
+  animation: float-orb-reverse 15s ease-in-out infinite;
+}
+
+.text-warm-shimmer {
+  background: linear-gradient(110deg, #f5efe6 10%, #e8a87c 35%, #d97757 55%, #f5efe6 85%);
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer-warm 7s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fade-up 700ms cubic-bezier(0.22, 1, 0.36, 1) 110ms both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fade-up 750ms cubic-bezier(0.22, 1, 0.36, 1) 220ms both;
+}
+
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(217, 119, 87, 0.16),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 240ms ease;
+  pointer-events: none;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+.spotlight-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(217, 119, 87, 0.42);
+  box-shadow: 0 26px 64px rgba(217, 119, 87, 0.12), 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================================================
+   CLAUDE WARM LIGHT MODE (Parchment Ivory + Terracotta)
+   ========================================================= */
+html[data-theme="light"] {
+  color-scheme: light;
+  --background: #faf7f2;
+  --foreground: #1f1a16;
+  --muted: #65594e;
+  --line: rgba(48, 36, 26, 0.11);
+  --shadow: 0 18px 46px rgba(64, 44, 28, 0.08);
+}
+
+html[data-theme="light"] body {
+  color: #1f1a16;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(217, 119, 87, 0.14), transparent 34%),
+    radial-gradient(circle at 88% 6%, rgba(232, 168, 124, 0.14), transparent 30%),
+    linear-gradient(180deg, #faf7f2 0%, #f5efe6 52%, #faf6f0 100%);
+}
+
+html[data-theme="light"] header {
+  background-color: rgba(250, 247, 242, 0.88) !important;
+  border-color: rgba(48, 36, 26, 0.1) !important;
+}
+
+html[data-theme="light"] footer {
+  background-color: rgba(245, 239, 230, 0.88) !important;
+  border-color: rgba(48, 36, 26, 0.1) !important;
+}
+
+html[data-theme="light"] .bento-card,
+html[data-theme="light"] .glass-card {
+  background: linear-gradient(165deg, rgba(255, 254, 251, 0.96), rgba(248, 243, 236, 0.92));
+  border-color: rgba(48, 36, 26, 0.11);
+  box-shadow: 0 16px 40px rgba(64, 44, 28, 0.07);
+}
+
+html[data-theme="light"] .spotlight-card:hover {
+  border-color: rgba(201, 100, 66, 0.45);
+  box-shadow: 0 22px 50px rgba(201, 100, 66, 0.14), 0 12px 28px rgba(64, 44, 28, 0.06);
+}
+
+html[data-theme="light"] .grid-sheen {
+  background-image:
+    linear-gradient(rgba(48, 36, 26, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(48, 36, 26, 0.05) 1px, transparent 1px);
+}
+
+html[data-theme="light"] .text-warm-shimmer {
+  background: linear-gradient(110deg, #1f1a16 10%, #c96442 40%, #d97757 60%, #1f1a16 88%);
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Primary & secondary ink overrides on light parchment */
+html[data-theme="light"] [class*="text-[#fff9f2]"],
+html[data-theme="light"] [class*="text-white"] {
+  color: #1f1a16;
+}
+
+html[data-theme="light"] .btn-terracotta,
+html[data-theme="light"] .btn-terracotta * {
+  color: #fffaf5 !important;
+}
+
+/* Keep solid terracotta chat bubbles readable with white ink without affecting translucent /10-/20 tints */
+html[data-theme="light"] [class~="bg-[#d97757]"],
+html[data-theme="light"] [class~="bg-[#d97757]"] * {
+  color: #fffaf5 !important;
+}
+
+html[data-theme="light"] [class*="text-[#e8dfd3]"],
+html[data-theme="light"] [class*="text-[#ebe2d6]"],
+html[data-theme="light"] [class*="text-[#c7bbb0]"],
+html[data-theme="light"] [class*="text-slate-100"],
+html[data-theme="light"] [class*="text-slate-200"] {
+  color: #3d342d;
+}
+
+html[data-theme="light"] [class*="text-[#b5a89a]"],
+html[data-theme="light"] [class*="text-[#9c8e80]"],
+html[data-theme="light"] [class*="text-[#8a7d70]"],
+html[data-theme="light"] [class*="text-slate-300"],
+html[data-theme="light"] [class*="text-slate-400"] {
+  color: #6b5e52;
+}
+
+html[data-theme="light"] [class*="text-[#f5beaa]"],
+html[data-theme="light"] [class*="text-[#ffd9ca]"],
+html[data-theme="light"] [class*="text-[#f3c5b3]"],
+html[data-theme="light"] [class*="text-[#e89578]"],
+html[data-theme="light"] [class*="text-[#e58868]"],
+html[data-theme="light"] [class*="text-[#fbe4d8]"] {
+  color: #b85332;
+}
+
+html[data-theme="light"] [class*="text-emerald-100"],
+html[data-theme="light"] [class*="text-emerald-200"],
+html[data-theme="light"] [class*="text-emerald-300"],
+html[data-theme="light"] [class*="text-emerald-50"] {
+  color: #166534;
+}
+
+html[data-theme="light"] [class*="text-amber-100"],
+html[data-theme="light"] [class*="text-amber-300"],
+html[data-theme="light"] [class*="text-amber-50"] {
+  color: #92400e;
+}
+
+html[data-theme="light"] [class*="text-cyan-50"],
+html[data-theme="light"] [class*="text-cyan-100"],
+html[data-theme="light"] [class*="text-cyan-200"],
+html[data-theme="light"] [class*="text-cyan-300"] {
+  color: #b85332;
+}
+
+html[data-theme="light"] [class*="text-rose-100"],
+html[data-theme="light"] [class*="text-rose-200"],
+html[data-theme="light"] [class*="text-rose-300"] {
+  color: #be123c;
+}
+
+/* Keep dark translucent modal backdrops & close buttons readable in Light Mode */
+html[data-theme="light"] .modal-backdrop {
+  background-color: rgba(20, 16, 13, 0.78) !important;
+}
+
+html[data-theme="light"] .modal-close-btn,
+html[data-theme="light"] .modal-close-btn * {
+  background-color: #1f1a16 !important;
+  color: #fff9f2 !important;
+}
+
+/* Keep user chat inline code pills readable inside terracotta bubbles */
+html[data-theme="light"] [class~="bg-[#d97757]"] code {
+  background-color: rgba(20, 16, 13, 0.24) !important;
+  color: #fffaf5 !important;
+}
+
+/* Inner card, code & input surfaces in light mode */
+html[data-theme="light"] [class*="bg-[#151210"],
+html[data-theme="light"] [class*="bg-[#161311"],
+html[data-theme="light"] [class*="bg-[#171411"],
+html[data-theme="light"] [class*="bg-[#181512"],
+html[data-theme="light"] [class*="bg-[#1b1714"],
+html[data-theme="light"] [class*="bg-[#1e1a17"],
+html[data-theme="light"] [class*="bg-[#211d1a"],
+html[data-theme="light"] [class*="bg-[#231e1a"],
+html[data-theme="light"] [class*="bg-[#241f1b"],
+html[data-theme="light"] [class*="bg-[#26211d"],
+html[data-theme="light"] [class*="bg-slate-950"] {
+  background-color: #f3ede4;
+}
+
+html[data-theme="light"] [class*="bg-[#f5efe6]"],
+html[data-theme="light"] [class*="bg-white/"] {
+  background-color: rgba(48, 36, 26, 0.05);
+}
+
+html[data-theme="light"] [class*="border-[#f5efe6]"],
+html[data-theme="light"] [class*="border-white/"] {
+  border-color: rgba(48, 36, 26, 0.12);
+}
+
+html[data-theme="light"] pre {
+  background-color: #241f1b !important;
+  color: #f5efe6 !important;
+}
+
+html[data-theme="light"] pre code {
+  color: #f5d0b5 !important;
+}
+
+html[data-theme="light"] .prose-lesson p,
+html[data-theme="light"] .prose-lesson ul {
+  color: #3d342d;
+}
+
+html[data-theme="light"] .prose-lesson h2 {
+  color: #1f1a16;
+}

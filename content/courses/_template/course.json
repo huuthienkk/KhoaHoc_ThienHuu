@@ -1,0 +1,21 @@
+{
+  "id": "ten-khoa-hoc-moi",
+  "slug": "ten-khoa-hoc-moi",
+  "title": "Khóa học mẫu: Tên khóa học của bạn",
+  "description": "Mô tả ngắn gọn kết quả học viên đạt được sau khóa học này.",
+  "level": "Người mới bắt đầu",
+  "order": 2,
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ten-khoa-hoc-moi-bai-1",
+      "title": "Bài 1: Cài đặt & làm quen",
+      "description": "Hướng dẫn từng bước kèm hình ảnh minh họa.",
+      "moduleTitle": "Chương 1: Khởi động",
+      "order": 1,
+      "isPreview": true,
+      "contentRevision": "2026-v1",
+      "contentFile": "lessons/01-bai-mau.md"
+    }
+  ]
+}
